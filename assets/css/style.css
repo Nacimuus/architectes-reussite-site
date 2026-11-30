@@ -752,3 +752,4 @@ a[href^="mailto:"]{overflow-wrap:break-word}
   .consent a{display:inline-block;padding:4px 0}
 }
 @media(max-width:350px){.tcard{height:500px}.tc-back{padding:22px 18px 18px}.tc-back p{font-size:13px;line-height:1.5}}
+.steps.three{grid-template-columns:repeat(3,1fr)}@media(max-width:860px){.steps.three{grid-template-columns:1fr}}
