@@ -36,8 +36,8 @@
       { "@type": "Country", "name": "Algérie" },
       { "@type": "Place", "name": "Afrique" }
     ],
-    "knowsAbout": ["Formation des jeunes", "Voyage humanitaire", "Collecte de dons", "Accompagnement des orphelinats"]{% if site.org.linkedin != "" %},
-    "sameAs": ["{{ site.org.linkedin }}"]{% endif %}
+    "knowsAbout": ["Formation des jeunes", "Voyage humanitaire", "Collecte de dons", "Accompagnement des orphelinats"]{% if site.org.instagram != "" or site.org.linkedin != "" %},
+    "sameAs": [{% if site.org.instagram != "" %}"{{ site.org.instagram }}"{% endif %}{% if site.org.instagram != "" and site.org.linkedin != "" %}, {% endif %}{% if site.org.linkedin != "" %}"{{ site.org.linkedin }}"{% endif %}]{% endif %}
   }
   </script>
 </head>

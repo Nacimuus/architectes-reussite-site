@@ -9,7 +9,8 @@ lang: fr
 logo: /assets/img/logo.png
 social:
   name: "Les Architectes de la Réussite"
-  links: []        # LinkedIn et autres profils ajoutés dès qu'ils existent
+  links:          # profils officiels de l'association (LinkedIn à ajouter dès qu'il existe)
+    - "https://www.instagram.com/lesarchitectesdelareussite/"
 defaults:
   - scope:
       path: ""
@@ -40,6 +41,7 @@ org:
   email: "contact@lesarchitectesdelareussite.com"
   rna: "W922022099"
   linkedin: ""       # à renseigner
+  instagram: "https://www.instagram.com/lesarchitectesdelareussite/"
   helloasso: ""      # URL de la campagne HelloAsso (Phase 0)
   formspree: "https://formspree.io/f/xbgojzko"
   ga4: "G-E7JRTLMV8E" # identifiant de mesure Google Analytics 4
