@@ -768,3 +768,13 @@ a[href^="mailto:"]{overflow-wrap:break-word}
 .meth-quote{text-align:center;margin:40px auto 0;max-width:720px;font-family:'Playfair Display';font-style:italic;font-size:clamp(1.3rem,2.6vw,1.75rem);color:var(--ink)}
 @media(max-width:860px){.methode{padding-top:60px}.meth-grid{grid-template-columns:1fr;gap:18px}.meth-card{padding:28px 22px 24px}}
 .float-sec{z-index:2}
+
+/* deux piliers (décembre 2026) */
+.pgrid-neo.two{grid-template-columns:repeat(2,1fr)}
+@media(max-width:860px){.pgrid-neo.two{grid-template-columns:1fr}}
+.grid3.themes{gap:20px}
+.themes-extra{margin:26px auto 0;max-width:760px;text-align:center;color:var(--ink-soft);font-size:15.5px}
+.themes-extra strong{color:var(--ink)}
+.steps.four{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1000px){.steps.four{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.steps.four{grid-template-columns:1fr}}

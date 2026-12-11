@@ -16,7 +16,7 @@ qui-sommes-nous.html
 programmes.html            → hub
 academie.html              → /programmes/academie/
 actions-humanitaires.html  → /programmes/actions-humanitaires/
-solidarite-numerique.html  → /programmes/solidarite-numerique/
+solidarite-numerique.html  → /programmes/solidarite-numerique/ (redirection vers Le Socle)
 soutenir.html · contact.html · actualites.html
 mentions-legales.html · politique-confidentialite.html
 _posts/                    → articles d'actualité (1 fichier = 1 article)
@@ -56,7 +56,7 @@ Chaque action a sa propre page, référencée par Google, et apparaît automatiq
 
 ## À relire avant publication
 
-- **La Clé de Voûte** (solidarité numérique) : première version rédactionnelle, à valider.
+- **La Clé de Voûte** : fusionnée dans Le Socle (décembre 2026), la page redirige.
 - **Mentions légales** et **Politique de confidentialité** : modèles à compléter/valider.
 - **Logo** : version détourée fournie ; prévoir un logo vectoriel (SVG) pour une netteté parfaite à terme.
 - **Photos** : aucune photo fictive. Les vrais visuels de terrain viendront enrichir le site après les premières actions.
