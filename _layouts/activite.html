@@ -35,6 +35,6 @@ layout: default
   <div class="wrap">
     <h2>Aidez-nous à mener la prochaine action.</h2>
     <p>Un don, du matériel ou un peu de votre temps : chaque soutien compte.</p>
-    <div class="cta"><a href="{% if site.org.helloasso != "" %}{{ '/soutenir/' | relative_url }}{% else %}{{ '/promesse-de-don/' | relative_url }}{% endif %}" class="btn btn-don">Faire un don</a><a href="{{ '/soutenir/' | relative_url }}" class="btn btn-ghost">Autres façons d'aider</a></div>
+    <div class="cta"><a href="{% include don-url.html %}" class="btn btn-don">Faire un don</a><a href="{{ '/soutenir/' | relative_url }}" class="btn btn-ghost">Autres façons d'aider</a></div>
   </div>
 </section>

@@ -39,7 +39,8 @@ permalink: /soutenir/
         <h3>Faire un don</h3>
         <p>Un don ponctuel ou régulier finance directement nos opérations et la gratuité de nos programmes.</p>
         {% if site.org.helloasso != "" %}
-        <p style="margin-top:16px"><a href="{{ site.org.helloasso }}" class="btn btn-don">Donner via HelloAsso</a></p>
+        <p style="margin-top:16px"><a href="{{ site.org.helloasso }}" class="btn btn-don">Faire un don en ligne</a></p>
+        <p style="font-size:13px">Paiement sécurisé via HelloAsso. 100 % de votre don revient à l'association ; la contribution à HelloAsso proposée au paiement est facultative. Vous préférez un virement ? <a href="{{ '/promesse-de-don/' | relative_url }}" style="color:var(--green-deep)">Faites une promesse de don</a>.</p>
         {% else %}
         <p style="margin-top:16px"><a href="{{ '/promesse-de-don/' | relative_url }}" class="btn btn-don">Faire une promesse de don</a></p>
         <p style="font-size:13px;font-style:italic">Le paiement en ligne (HelloAsso) arrive bientôt. En attendant, engagez-vous dès maintenant : nous revenons vers vous pour le règlement.</p>

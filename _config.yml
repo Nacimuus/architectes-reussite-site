@@ -42,7 +42,7 @@ org:
   rna: "W922022099"
   linkedin: ""       # à renseigner
   instagram: "https://www.instagram.com/lesarchitectesdelareussite/"
-  helloasso: ""      # URL de la campagne HelloAsso (Phase 0)
+  helloasso: "https://www.helloasso.com/associations/les-architectes-de-la-reussite/formulaires/1" # campagne de dons HelloAsso
   formspree: "https://formspree.io/f/xbgojzko"
   ga4: "G-E7JRTLMV8E" # identifiant de mesure Google Analytics 4
 
