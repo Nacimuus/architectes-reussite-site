@@ -1,0 +1,33 @@
+---
+layout: default
+active: soutenir
+title: "Faire un don"
+description: "Soutenez Les Architectes de la Réussite : don ponctuel ou mensuel, paiement sécurisé, reçu fiscal envoyé automatiquement."
+permalink: /don/
+---
+
+<section class="phero">
+  <svg class="arcs" viewBox="0 0 1000 700" aria-hidden="true" fill="none"><g>
+    <circle cx="500" cy="700" r="210" stroke="var(--red)" stroke-width="12" opacity=".14"/>
+    <circle cx="500" cy="700" r="290" stroke="var(--gold)" stroke-width="12" opacity=".14"/>
+    <circle cx="500" cy="700" r="370" stroke="var(--green)" stroke-width="12" opacity=".09"/>
+  </g></svg>
+  <div class="wrap">
+    <div class="crumb"><a href="{{ '/soutenir/' | relative_url }}">S'engager</a> · Faire un don</div>
+    <h1>Faire un don</h1>
+    <p class="lead">Votre don fait vivre nos actions, ici et en Afrique. Paiement sécurisé, reçu fiscal envoyé automatiquement par e-mail.</p>
+  </div>
+</section>
+
+<section class="don-full">
+  <div class="wrap">
+    {% if site.org.helloasso != "" %}
+    <iframe id="haWidget" title="Formulaire de don HelloAsso" allow="payment 'self' https://paymenthub.helloassopay.com https://helloasso.com" allowtransparency="true" scrolling="auto" src="{{ site.org.helloasso }}/widget" style="width:100%;height:750px;border:none;" onload="window.addEventListener('message', function(e) { const haWidgetElement = document.getElementById('haWidget'); if (!haWidgetElement || e.source !== haWidgetElement.contentWindow || !e.data || !e.data.height) return; haWidgetElement.style.height = e.data.height + 'px';})"></iframe>
+    {% else %}
+    <p><a href="{{ '/promesse-de-don/' | relative_url }}" class="btn btn-don">Faire une promesse de don</a></p>
+    {% endif %}
+    <div class="note-box" style="max-width:820px;margin:28px auto 0">
+      <strong>Autres façons de donner :</strong> vous préférez un virement ? <a href="{{ '/promesse-de-don/' | relative_url }}" style="color:var(--green-deep)">Faites une promesse de don</a>. Pour du matériel, des vêtements ou des fournitures, <a href="{{ '/soutenir/' | relative_url }}#contact" style="color:var(--green-deep)">contactez-nous</a>.
+    </div>
+  </div>
+</section>

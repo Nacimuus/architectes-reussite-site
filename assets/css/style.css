@@ -778,3 +778,19 @@ a[href^="mailto:"]{overflow-wrap:break-word}
 .steps.four{grid-template-columns:repeat(4,1fr)}
 @media(max-width:1000px){.steps.four{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.steps.four{grid-template-columns:1fr}}
+
+/* ===== Dons HelloAsso (déc. 2026) ===== */
+.don-sec{background:var(--ivory)}
+.don-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,26rem);gap:48px;align-items:start}
+.don-text h2{margin:6px 0 14px}
+.don-text p{color:var(--ink-soft);line-height:1.65}
+.don-points{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}
+.don-points li{display:flex;gap:10px;font-size:15px;color:var(--ink-soft);line-height:1.5}
+.don-points .c{color:var(--green-deep);font-weight:700;flex:none}
+.don-alt{font-size:14px}
+.don-alt a{color:var(--green-deep);font-weight:600}
+.don-widget{min-width:0}
+.support-grid.two{grid-template-columns:repeat(2,1fr)}
+.don-full .wrap{max-width:900px}
+@media(max-width:860px){.don-split{grid-template-columns:1fr;gap:28px}}
+@media(max-width:600px){.support-grid.two{grid-template-columns:1fr}}
